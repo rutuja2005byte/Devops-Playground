@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/OWNER/azure-devops-playground.git
+    repoURL: https://github.com/rutuja2005byte/Devops-Playground.git
     targetRevision: main
     path: k8s
   destination:

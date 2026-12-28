@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: azure-playground:local
+          image: ghcr.io/rutuja2005byte/devops-playground:fc9a60bf92224b8e272c5bc851ce4d42748f38ed
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080

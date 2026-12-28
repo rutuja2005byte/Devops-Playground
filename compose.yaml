@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    image: azure-playground:local
+    ports:
+      - "8080:8080"
+    environment:
+      APP_ENV: compose
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 3

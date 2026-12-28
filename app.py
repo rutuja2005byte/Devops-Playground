@@ -9,7 +9,7 @@ def home():
     return jsonify(
         message="Hello from Azure DevOps Playground",
         environment=os.getenv("APP_ENV", "local"),
-        version="v1",
+        version="v2",
         instance=socket.gethostname(),
     )
 
